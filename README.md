@@ -58,6 +58,6 @@ There is no code. The skill is instructions only, and uses whatever search tool 
 
 ## Status
 
-Version 0.1. The method comes from a working tool described at [time-return.bid/research](https://time-return.bid/research/). This written version has not yet been run from start to finish by an independent agent; if you run it and something is unclear, an issue is welcome.
+Version 0.2. The method comes from a working tool described at [time-return.bid/research](https://time-return.bid/research/). Version 0.1 was run once from start to finish by an independent agent ([issue #1](https://github.com/Mashedoat/deep-research/issues/1)); the two gaps that run showed, attachments on a cited page and revisions that did not reach later sections, are now written into the procedure. Version 0.2 itself has not been rerun. If you run it and something is unclear, an issue is welcome.
 
 MIT licence.

@@ -14,7 +14,7 @@ The method rests on two ideas. **A report is only as good as its plan**, so the 
 - **Topic and scope.** One line each. If the scope is missing, state the scope you are assuming and go on; do not stop to ask.
 - **Today's date.** "Latest" and "recent" mean relative to today. Search terms and judgements must cover this year and the last one or two.
 - **A web search tool.** If you have none, say so at the top of the report, write from what you know, and mark every figure as unverified. Do not pretend to have searched.
-- **A search budget.** Default: **9 queries for the whole run**, 2 of them spent before planning. If the person gives another number, use theirs. Keep a ledger and show it (see "The report").
+- **A search budget.** Default: **9 queries for the whole run**, 2 of them spent before planning. If the person gives another number, use theirs. The budget counts queries; opening a page or a document you have already found is not a query. Keep a ledger and show it (see "The report").
 
 ## Who decides what
 
@@ -84,6 +84,8 @@ Discount any figure from a source that is selling something. When a broker or co
 
 Take everything that is on the page: if the article you opened also lists the same measure for five other companies, record all six. But do not reach outward. What is not in the evidence in your hands is not there.
 
+**Open what a source page attaches.** When a page you are citing links directly to a document that holds the detail (a list, a table, an annex, a PDF), open it before you hand the question to an interview. It costs no query. The attachment often turns a broad question ("when will there be a connection?") into a narrow one ("can this point give me the capacity I need, and on what terms?"). If you found the document and could not read it, it is **found, not read**: name it with its link under open questions, as the first public route to try. Never write that public sources hold nothing on a point when a document on it is sitting unread.
+
 **Write the step**
 First line: `Conclusion:` and one sentence. Then the detail.
 
@@ -95,7 +97,7 @@ First line: `Conclusion:` and one sentence. Then the detail.
 - **Numbers serve the conclusion.** Give a precise value only when it decides the judgement and has a source. Otherwise give a range, an order of magnitude or a direction, or write that no reliable public figure exists.
 - **Tables hold only what you can back.** A cell without data gets a dash or a qualitative level, labelled as such.
 - **Check by materiality.** When verifying a list of figures, spend the effort on the entries that would overturn the conclusion if wrong. Small entries can stay "single source, to verify".
-- **Write a finished report.** No "this search", "the page could not be fetched", "the user provided". State a gap as a fact about the data: "no authoritative disclosure of this capacity was found in public sources".
+- **Write a finished report.** No "this search", "the page could not be fetched", "the user provided". State a gap as a fact about the data: "no authoritative disclosure of this capacity was found in public sources". A document that exists but was not read is a different fact, and is stated as one: "the operator publishes a list of bookable points; its contents are not covered here".
 
 **Q5. What could public sources not settle?** *(the last page)*
 After the last step, gather the gaps the steps marked and write **Open questions and interview plan**, in two parts.
@@ -130,19 +132,29 @@ Conclusion: <what still stands between this study and a decision>
 
 ## Sources
 <every source cited, with URL, grouped by rank>
+
+## Searches
+<every query run, in order, the two pre-search queries included>
 ```
 
 ## Changing a finished step
 
-If the person objects to a step, redo that step with their point taken in, then redo every later step that depends on it. Leave the others alone. Feedback is written in as the report's own judgement.
+The person may object to a step, or hand you new evidence for it: a document you could not read, a row from a table. Either way:
+
+1. Redo that step with the point or the evidence taken in. New evidence follows the same rules as anything you found yourself: it is ranked, and one source means "to verify".
+2. From the plan's dependencies, list every later step that depends on the changed one. Go through each and change what the new fact changes.
+3. The last page depends on every step, so check it every time. A question the new fact answers comes off or becomes narrower; an interview question moves on to what is still unknown.
+4. In your reply, name the sections you changed and the ones you checked and left as they were.
+
+The core conclusion may well stay the same. That is not a reason to skip steps 2 and 3. Sections that do not depend on the changed step are left alone. Feedback is written in as the report's own judgement.
 
 ## Rules
 
 1. **Plan before you search.** Two pre-search queries, four passes, then show the plan.
 2. **Sources are ranked**, and a figure is only as good as where it came from.
 3. **Facts apart from judgements. One source means "to verify".**
-4. **The budget is a count.** When it runs out, write from what you have and say so.
-5. **Gaps are output.** What public sources cannot settle is ranked and becomes the interview plan.
+4. **The budget is a count of queries.** When it runs out, write from what you have and say so.
+5. **Gaps are output.** What public sources cannot settle is ranked and becomes the interview plan. A document found but not read is listed as that, not as a gap.
 6. **Never invent a figure**, and never fill a table to make it look complete.
 
 ## Worked example
