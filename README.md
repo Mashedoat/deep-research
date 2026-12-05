@@ -58,6 +58,6 @@ There is no code. The skill is instructions only, and uses whatever search tool 
 
 ## Status
 
-Version 0.2. The method comes from a working tool described at [time-return.bid/research](https://time-return.bid/research/). Version 0.1 was run once from start to finish by an independent agent ([issue #1](https://github.com/Mashedoat/deep-research/issues/1)); the two gaps that run showed, attachments on a cited page and revisions that did not reach later sections, are now written into the procedure. Version 0.2 itself has not been rerun. If you run it and something is unclear, an issue is welcome.
+Version 0.3. The method comes from a working tool described at [time-return.bid/research](https://time-return.bid/research/). Versions 0.1 and 0.2 were each run from start to finish by an independent agent on the same topic ([issue #1](https://github.com/Mashedoat/deep-research/issues/1)). In the second run, new evidence reached the later sections and the last page without the agent being told which to change. The first draft still missed the primary record, so 0.3 adds a check: before a gap that would change a conclusion goes to an interview, look for whoever publishes the original. Version 0.3 has not been rerun, and no run has yet been on a second topic. If you run it and something is unclear, an issue is welcome.
 
 MIT licence.

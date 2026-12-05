@@ -58,6 +58,8 @@ For each step add:
   | how ready a technology is | papers, patents |
 
   Name the measure, the region and the latest year. Use the language the sources are written in. Use the pre-search to drop queries for things that plainly cannot be found.
+
+  Name the publisher too. For the figure or record a step turns on, say who would issue the original (the authority, the operator, the registry, the company itself), and aim a query at that publisher's own pages, not only at coverage of it.
 - **Deep or not.** Mark the two or three steps that are mostly original reasoning: first-principles analysis, a judgement between routes, fatal risks and outlook. Everything else is gathering and ordering.
 
 **Then stop and show the plan.** Give the person the frame, the steps with their instructions and dependencies, which steps will be searched, and the budget. Ask if they want to change anything. If they do, change the plan and write the change in as your own judgement; the finished plan never says "the user asked". If they say go, or you were told to run without stopping, continue.
@@ -86,6 +88,8 @@ Take everything that is on the page: if the article you opened also lists the sa
 
 **Open what a source page attaches.** When a page you are citing links directly to a document that holds the detail (a list, a table, an annex, a PDF), open it before you hand the question to an interview. It costs no query. The attachment often turns a broad question ("when will there be a connection?") into a narrow one ("can this point give me the capacity I need, and on what terms?"). If you found the document and could not read it, it is **found, not read**: name it with its link under open questions, as the first public route to try. Never write that public sources hold nothing on a point when a document on it is sitting unread.
 
+**Before a gap goes to an interview, look for the primary record.** When a step leaves a gap that would change a conclusion, ask who is most likely to publish the original record that answers it: the authority that approves it, the operator that runs it, the registry that lists it, the company that files it. If budget is left, the next query goes to that source, ahead of a planned query on a step that matters less; the step that gives up its query is written without search and says so, as in Q4. If the budget is gone, the publisher and the record go on the last page as the public route to try. A record found and not read keeps its link and its status, as above. Opening a file from the page that publishes it is one way to reach the original; any route to it will do.
+
 **Write the step**
 First line: `Conclusion:` and one sentence. Then the detail.
 
@@ -102,7 +106,7 @@ First line: `Conclusion:` and one sentence. Then the detail.
 **Q5. What could public sources not settle?** *(the last page)*
 After the last step, gather the gaps the steps marked and write **Open questions and interview plan**, in two parts.
 
-1. **Open questions**, ranked by materiality: the ones that would overturn or clearly revise a conclusion come first. For each: the question; why it matters, meaning which step's judgement it shakes; and a public route still worth trying, named as a kind of document. Three to eight. Minor flaws such as "data slightly old" do not count.
+1. **Open questions**, ranked by materiality: the ones that would overturn or clearly revise a conclusion come first. For each: the question; why it matters, meaning which step's judgement it shakes; and a public route still worth trying, named as a kind of document and who publishes it. Three to eight. Minor flaws such as "data slightly old" do not count.
 2. **Interviews and internal data**: what public search cannot answer by its nature. Group by whom to ask. For each: who, what to ask, and which judgement it tests. The question must be concrete enough to say aloud: "when you replaced your supplier, how long did qualification take, and which process step held it up?", not "understand the market".
    - Company topics: customers, founders and management, competitors and former employees, internal data (financial statements, operating figures, orders in hand).
    - Industry, technology and policy topics: sector experts, associations, investor relations of leading companies, the responsible authority, a site visit.
@@ -154,7 +158,7 @@ The core conclusion may well stay the same. That is not a reason to skip steps 2
 2. **Sources are ranked**, and a figure is only as good as where it came from.
 3. **Facts apart from judgements. One source means "to verify".**
 4. **The budget is a count of queries.** When it runs out, write from what you have and say so.
-5. **Gaps are output.** What public sources cannot settle is ranked and becomes the interview plan. A document found but not read is listed as that, not as a gap.
+5. **Gaps are output.** What public sources cannot settle is ranked and becomes the interview plan. Before a gap that would change a conclusion goes there, the publisher of the primary record is tried first. A document found but not read is listed as that, not as a gap.
 6. **Never invent a figure**, and never fill a table to make it look complete.
 
 ## Worked example
